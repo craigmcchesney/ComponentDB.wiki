@@ -1,0 +1,13 @@
+Additional action buttons can be added to the standard list view.  In this example, I added an "Import" button to the cable design list view.
+
+itemDomainCableDesignListActionButtons.xhtml: Defined section “additionalListButtons”.  Added to it an “Import” button:
+<pre>
+    <ui:define name ="additonalListButtons">
+        <p:commandButton value="Import"
+                         icon="ui-icon-plus"
+                         action="#{ItemDomainCableDesignController.prepareWizardImport()}"/> 
+
+    </ui:define>
+</pre>
+
+ItemDomainCableDesignController.java: Added prepareWizardImport() to set up the (non-existent) import wizard, so currently does nothing.
