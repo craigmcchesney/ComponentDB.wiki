@@ -1,0 +1,1 @@
+[[steps for adding new cable wizard subclass]]
