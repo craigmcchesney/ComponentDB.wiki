@@ -1,13 +1,15 @@
-BundleWizard.java: Created new class following pattern of CircuitWizard.java.
+Here are the steps for adding a new cable wizard subclass, using the BundleWizard as an example.
 
-ItemDomainMachineDesignController.java: Added member variable “displayAddCableBundlePanel”.  Added code to reset() for the new variable.  Added getter method for new variable.  Added new method “prepareWizardBundle()” following pattern of prepareWizardCircuit().
+> BundleWizard.java: Created new class following pattern of CircuitWizard.java.
 
-addCableSubMenu.xhtml: Added menu item for cable bundle following pattern for cable circuit.
+> ItemDomainMachineDesignController.java: Added member variable “displayAddCableBundlePanel”.  Added code to reset() for the new variable.  Added getter method for new variable.  Added new method “prepareWizardBundle()” following pattern of prepareWizardCircuit().
 
-itemDomainMachineDesignDualColumnListViewAddCablePanel.xhtml: Added new block for displayAddCableBundlePanel.
+> addCableSubMenu.xhtml: Added menu item for cable bundle following pattern for cable circuit.
 
-itemDomainMachineDesignDualColumnListViewAddCableBundlePanel.xhtml: Added as new file starting with copy of the add cable bundle panel.
+> itemDomainMachineDesignDualColumnListViewAddCablePanel.xhtml: Added new block for displayAddCableBundlePanel.
 
-itemDomainMachineDesignDualPanelListViewPanelGrid.xhtml: Added include for new cable bundle panel.
+> itemDomainMachineDesignDualColumnListViewAddCableBundlePanel.xhtml: Added as new file starting with copy of the add cable bundle panel.
 
-bundleWizard.xhtml: Created new file as copy of circuitWizard.xhtml.
+> itemDomainMachineDesignDualPanelListViewPanelGrid.xhtml: Added include for new cable bundle panel.
+
+> bundleWizard.xhtml: Created new file as copy of circuitWizard.xhtml.
