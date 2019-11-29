@@ -1,0 +1,1 @@
+[["template" for new subclass of ItemDomainCableDesignWizardBase.java]]
