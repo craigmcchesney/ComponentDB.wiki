@@ -1,0 +1,23 @@
+I discovered the hard way that update="someComponentId" does not work for a commandLink nested inside a datatable.  After some searching I found that you must use the syntax 'update=":formId:componentId" to make the update work.  E.g., the example below works, but if I change the commandLink update to update="#{viewName}MembersPanel", an error results.
+<pre>
+            <p:outputPanel id="#{viewName}MembersPanel">
+
+                <p:dataTable id="#{viewName}MemberDataTable" 
+                             var="member" 
+                             value="#{wizardController.members}"
+                             emptyMessage="No members added.">
+
+                    <p:column headerText="Action">
+                        <p:commandLink value="Remove" 
+                                       update=":addCircuitForm:#{viewName}MembersPanel" 
+                                       process=":addCircuitForm:#{viewName}MembersPanel">
+                            <p:collector value="#{member}" 
+                                         removeFrom="#{wizardController.members}" 
+                                         unique="true"/>
+                        </p:commandLink>
+                    </p:column>
+
+                </p:dataTable>
+
+            </p:outputPanel>
+</pre>
