@@ -1,1 +1,1 @@
-[[primefaces data table notes]]
+[[primefaces datatable notes]]
