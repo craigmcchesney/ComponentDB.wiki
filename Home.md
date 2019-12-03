@@ -2,4 +2,4 @@
 
 [[CDB code snippets]]
 
-[[Primefaces notes]]
+[[primefaces notes]]
