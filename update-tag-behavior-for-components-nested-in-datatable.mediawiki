@@ -9,8 +9,8 @@ I discovered the hard way that update="someComponentId" does not work for a comm
 
                     <p:column headerText="Action">
                         <p:commandLink value="Remove" 
-                                       update=":addCircuitForm:#{viewName}MembersPanel" 
-                                       process=":addCircuitForm:#{viewName}MembersPanel">
+                                       update="@form:#{viewName}MembersPanel" 
+                                       process="@form:#{viewName}MembersPanel">
                             <p:collector value="#{member}" 
                                          removeFrom="#{wizardController.members}" 
                                          unique="true"/>
