@@ -1,0 +1,10 @@
+* back up the database (from ComponentDB directory):
+** “make backup”
+*** this currently fails with “Backing up cdb web app Error: file /home/craig/dev/git/craigmcchesney/cdb/support-craig/payara/linux-x86_64/glassfish/domains/production/applications/__internal/cdb/cdb.war was not found”, but seems to successfully backup the database
+* copy backup to staging directory
+** mkdir -p ../db/cdb/
+** cp ../backup/cdb/`date +%Y%m%d`/populate* ../db/cdb
+* make the database
+** make db
+*** enter root database password
+*** should list each table it restores and success message at end
