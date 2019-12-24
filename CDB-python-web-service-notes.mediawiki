@@ -1,0 +1,18 @@
+The script to install the python support (install_python_packages.sh) fails on installing sphinx, saying python3.5 is required.  I commented out that line and re-ran it.  After it completed successfully and I was able to bring up the web service and successfully run a couple of tests.
+
+The CDB portal must be running before starting the web service.  To bring up/down the environment, here are the commands:
+
+<pre>
+source setup.sh
+make clean
+make configure
+make deploy-cdb-plugin
+make configure-web-portal
+make deploy-web-portal
+make deploy-web-service
+
+make undeploy-web-service
+make undeploy-web-portal
+make unconfigure-web-portal
+~/git/cdb/support-craig/payara/linux-x86_64/bin/asadmin stop-domain domain1
+</pre>
