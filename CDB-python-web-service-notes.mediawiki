@@ -14,5 +14,5 @@ make deploy-web-service
 make undeploy-web-service
 make undeploy-web-portal
 make unconfigure-web-portal
-~/git/cdb/support-craig/payara/linux-x86_64/bin/asadmin stop-domain domain1
+~/git/cdb/support-craig/glassfish/linux-x86_64/bin/asadmin stop-domain domain1
 </pre>
